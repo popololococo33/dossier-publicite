@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Nos chiffres · Dossier publicité</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="barre"><a href="index.html">Dossier publicité</a><button type="button" id="ouvre-menu" aria-controls="menu" aria-expanded="false">Menu</button></header>
+<nav class="menu" id="menu" aria-label="Pages du dossier">
+<a class="nom" href="index.html">Dossier publicité</a>
+<span class="sous">Cosmosoft et Pilote · relevé du 14 décembre 2026</span>
+<h2>Comprendre</h2><ul><li><a href="index.html">L&#x27;essentiel</a></li><li><a href="marche.html">Le marché</a></li><li><a href="concurrents.html">Les concurrents</a></li><li><a href="publicites.html">Leurs publicités</a></li><li><a href="ce-qui-marche.html">Ce qui marche</a></li></ul><h2>Préparer</h2><ul><li><a href="formats.html">Les formats</a></li><li><a href="nos-publicites.html">Nos publicités</a></li><li><a href="nos-chiffres.html" aria-current="page">Nos chiffres</a></li></ul><h2>Lancer</h2><ul><li><a href="plan.html">Le plan de lancement</a></li><li><a href="apres-le-clic.html">Après le clic</a></li><li><a href="regles.html">Les règles</a></li></ul><h2>Annexes</h2><ul><li><a href="methode.html">Méthode et sources</a></li></ul>
+</nav>
+<main id="contenu">
+<article class="page">
+
+<h1>Ce que 500&nbsp;€ peuvent rapporter</h1>
+<p class="chapo">Un calcul, pas une promesse. Déplacez chaque réglage et regardez ce qui change.</p>
+
+<div class="simu" id="simu">
+<div class="reglages">
+<div class="actions" role="group" aria-label="Réglages tout faits">
+<button type="button" class="puce" data-reglage="prudent" aria-pressed="false">Prudent</button>
+<button type="button" class="puce" data-reglage="moyen" aria-pressed="true">Moyen</button>
+<button type="button" class="puce" data-reglage="favorable" aria-pressed="false">Favorable</button>
+</div>
+<div class="champ"><label for="s-budget"><span>Budget</span><output id="o-budget" for="s-budget"></output></label><input type="range" id="s-budget" min="100" max="5000" step="50"><small>Ce qu&#x27;on dépense en publicité.</small></div>
+<div class="champ"><label for="s-cpm"><span>Prix de mille affichages</span><output id="o-cpm" for="s-cpm"></output></label><input type="range" id="s-cpm" min="4" max="30" step="0.5"><small>En France, des outils du marché donnent 8 à 14 € dans le fil.</small></div>
+<div class="champ"><label for="s-clic"><span>Affichages qui donnent un clic</span><output id="o-clic" for="s-clic"></output></label><input type="range" id="s-clic" min="0.2" max="3" step="0.1"><small>Repère américain 2025, tous secteurs : 1,7 %.</small></div>
+<div class="champ"><label for="s-conv"><span>Clics qui donnent un contact</span><output id="o-conv" for="s-conv"></output></label><input type="range" id="s-conv" min="0.5" max="15" step="0.5"><small>Pages de logiciels : 3,8 % au milieu du classement.</small></div>
+<div class="champ"><label for="s-qualif"><span>Contacts qualifiés</span><output id="o-qualif" for="s-qualif"></output></label><input type="range" id="s-qualif" min="10" max="80" step="1"><small>Ceux qui sont bien du métier et répondent quand on rappelle.</small></div>
+<div class="champ"><label for="s-vente"><span>Contacts qualifiés qui deviennent clients</span><output id="o-vente" for="s-vente"></output></label><input type="range" id="s-vente" min="5" max="50" step="1"><small>Notre hypothèse. Aucun repère public.</small></div>
+<div class="champ"><label for="s-prix"><span>Prix par mois, hors taxes</span><output id="o-prix" for="s-prix"></output></label><input type="range" id="s-prix" min="19" max="399" step="1"><small>79 € est le prix proposé pour Cosmosoft, à confirmer. Pour Pilote, mettez le vôtre.</small></div>
+<div class="champ"><label for="s-duree"><span>Durée d&#x27;un abonnement</span><output id="o-duree" for="s-duree"></output></label><input type="range" id="s-duree" min="6" max="60" step="1"><small>Notre hypothèse : deux ans.</small></div>
+<button type="button" class="bouton clair mini" id="simu-raz" style="justify-self:start">Revenir au réglage moyen</button>
+</div>
+<div>
+<ol class="flux" aria-live="polite"><li id="e-0"><b class="e-val">—</b><span>affichages</span><small></small></li><li id="e-1"><b class="e-val">—</b><span>personnes touchées</span><small></small></li><li id="e-2"><b class="e-val">—</b><span>clics</span><small></small></li><li id="e-3"><b class="e-val">—</b><span>contacts</span><small></small></li><li id="e-4"><b class="e-val">—</b><span>contacts qualifiés</span><small></small></li><li id="e-5" class="fin"><b class="e-val">—</b><span>clients</span><small></small></li></ol>
+<div class="resultats">
+<div><b id="r-contact">—</b><span>par contact</span></div>
+<div><b id="r-qualif">—</b><span>par contact qualifié</span></div>
+<div><b id="r-client">—</b><span>par client</span></div>
+<div><b id="r-revenu">—</b><span>de chiffre d'affaires sur la durée de l'abonnement</span></div>
+<div><b id="r-retour">—</b><span>de chiffre d'affaires pour 1 € de publicité</span></div>
+<div><b id="r-mois">—</b><span>d'abonnement pour rembourser la publicité</span></div>
+</div>
+<p class="repere-ligne" id="phrase-simu"></p>
+<p class="repere-ligne">Repères publiés, à prendre comme des ordres de grandeur : 27,66 dollars par contact sur Meta aux États-Unis, tous secteurs confondus (2025). Aucune étude fiable en euros pour la France.</p>
+</div>
+</div>
+<aside class="note estimation"><b>Estimation</b><p>Tous ces réglages sont des hypothèses. Le chiffre d'affaires n'est pas un bénéfice : il ne compte ni le coût du logiciel, ni le temps passé à rappeler. Ce n'est pas un conseil financier.</p></aside>
+
+<h2>Trois scénarios pour 500&nbsp;€</h2>
+<p>Les mêmes 500&nbsp;€ donnent entre 6 et 28 contacts selon que la publicité plaît ou non. C'est pour connaître ce chiffre qu'on fait un test.</p>
+<div class="tab-defile"><table class="tab"><thead><tr><th class="" scope="col">Scénario</th><th class="" scope="col">Mille affichages, taux de clic, clics en contacts</th><th class="n" scope="col">Affichages</th><th class="n" scope="col">Clics</th><th class="n" scope="col">Contacts</th><th class="n" scope="col">Qualifiés</th><th class="n" scope="col">Par contact</th><th class="n" scope="col">Par contact qualifié</th></tr></thead><tbody><tr><td class=""><b>Prudent</b></td><td class="">15 €, 0,7 %, 2,5 %</td><td class="n">33 333</td><td class="n">233</td><td class="n">5,8</td><td class="n">2,0</td><td class="n">86 €</td><td class="n">245 €</td></tr><tr><td class=""><b>Moyen</b></td><td class="">10 €, 1 %, 3 %</td><td class="n">50 000</td><td class="n">500</td><td class="n">15</td><td class="n">6,0</td><td class="n">33 €</td><td class="n">83 €</td></tr><tr><td class=""><b>Favorable</b></td><td class="">7 €, 1,3 %, 3 %</td><td class="n">71 429</td><td class="n">929</td><td class="n">28</td><td class="n">10</td><td class="n">18 €</td><td class="n">50 €</td></tr></tbody></table></div>
+
+<h2>Et avec plus de budget</h2>
+<p>Au réglage moyen, les chiffres montent avec le budget. En immobilier, pas indéfiniment.</p>
+<div class="tab-defile"><table class="tab"><thead><tr><th class="" scope="col">Budget</th><th class="n" scope="col">Affichages</th><th class="n" scope="col">Personnes touchées</th><th class="n" scope="col">Clics</th><th class="n" scope="col">Contacts</th><th class="n" scope="col">Qualifiés</th><th class="n" scope="col">Clients</th></tr></thead><tbody><tr><td class=""><b>500 €</b></td><td class="n">50 000</td><td class="n">22 222</td><td class="n">500</td><td class="n">15</td><td class="n">6,0</td><td class="n">1,2</td></tr><tr><td class=""><b>1 500 €</b></td><td class="n">150 000</td><td class="n">66 667</td><td class="n">1 500</td><td class="n">45</td><td class="n">18</td><td class="n">3,6</td></tr><tr><td class=""><b>5 000 €</b></td><td class="n">500 000</td><td class="n">222 222</td><td class="n">5 000</td><td class="n">150</td><td class="n">60</td><td class="n">12</td></tr></tbody></table></div>
+<aside class="note limite"><b>Limite</b><p>Le métier compte environ 200 000 personnes, salariés et mandataires réunis. Avec 5 000 €, la publicité serait montrée 500 000 fois : les mêmes personnes la verraient plusieurs fois, et le prix du contact monterait. Le calcul ci-dessus ne le prend pas en compte.</p></aside>
+
+<h2>Ce que dépense La Boîte Immo, pour comparer</h2>
+<p>Ses deux publicités principales ont touché 249&nbsp;743 personnes en deux mois et demi.</p>
+<div class="tab-defile"><table class="tab sans-tete"><tbody><tr><th scope="row" class="ligne">Dépensé sur ces deux publicités</th><td class="">2 200 à 11 200 €, selon notre estimation</td></tr><tr><th scope="row" class="ligne">Par mois</th><td class="">900 à 4 500 €, à peu près</td></tr><tr><th scope="row" class="ligne">Ciblage déclaré</th><td class="">France entière, 25 à 65 ans et plus, tous genres</td></tr><tr><th scope="row" class="ligne">Part de l'audience de 65 ans ou plus</th><td class="">26 à 31 %, selon la publicité</td></tr></tbody></table></div>
+<aside class="note estimation"><b>Estimation</b><p>Calcul fait avec deux hypothèses à nous : chaque personne a vu la publicité entre 1,5 et 3 fois, et mille affichages coûtent entre 6 et 15 €. La Boîte Immo ne publie ni son budget ni ce que lui coûte un contact.</p></aside>
+
+<h2 id="carnet-titre">Le carnet de résultats</h2>
+<p>Quand la campagne tourne, notez ici les vrais chiffres, une ligne par semaine et par publicité. Le carnet calcule le prix de mille affichages, le taux de clic et le prix du contact, à comparer avec le simulateur.</p>
+<aside class="note bon"><b>Confidentiel</b><p>Ce que vous saisissez reste dans ce navigateur, sur cet appareil. Rien n'est envoyé ni publié. Pour le garder ou le passer sur un autre appareil, exportez le fichier.</p></aside>
+<form class="carnet-form" id="carnet-form">
+<label>Date<input type="date" name="date"></label>
+<label>Produit<select name="produit"><option>Cosmosoft</option><option>Pilote</option></select></label>
+<label>Publicité<input type="text" name="pub" maxlength="60" placeholder="DPE, accroche 1" required></label>
+<label>Dépensé (€)<input type="number" name="dep" min="0" step="0.01" required></label>
+<label>Affichages<input type="number" name="aff" min="0" step="1" required></label>
+<label>Clics<input type="number" name="clics" min="0" step="1" required></label>
+<label>Contacts<input type="number" name="contacts" min="0" step="1" required></label>
+<label>Qualifiés<input type="number" name="qualif" min="0" step="1"></label>
+<label>Clients<input type="number" name="clients" min="0" step="1"></label>
+<button type="submit" class="bouton">Ajouter la ligne</button>
+</form>
+<p class="gris" id="carnet-vide">Le carnet est vide pour l'instant.</p>
+<div class="tab-defile"><table class="tab" id="carnet" hidden><thead><tr><th>Date</th><th>Produit</th><th>Publicité</th><th class="n">Dépensé</th><th class="n">Affichages</th><th class="n">Clics</th><th class="n">Contacts</th><th class="n">Qualifiés</th><th class="n">Clients</th><th class="n">Mille affichages</th><th class="n">Taux de clic</th><th class="n">Par contact</th><th></th></tr></thead><tbody></tbody></table></div>
+<div class="actions"><button type="button" class="bouton clair mini" id="carnet-export">Exporter le carnet</button><label class="bouton clair mini" style="cursor:pointer">Importer un carnet<input type="file" id="carnet-import" accept="application/json,.json" hidden></label></div>
+
+<h2>Ce qu'on ne sait pas</h2>
+<ul>
+<li>Ce que coûte un contact aux concurrents : aucun ne le publie.</li>
+<li>Le prix d'un clic sur Google pour nos mots : seul l'outil de planification de Google le donne, avec un compte.</li>
+<li>La part des contacts qui deviennent clients chez nous : on ne le saura qu'après les premiers.</li>
+</ul>
+
+<nav class="suite" aria-label="Pages voisines"><a href="nos-publicites.html"><small>Page précédente</small><b>Nos publicités</b></a><a href="plan.html" style="text-align:right"><small>Page suivante</small><b>Le plan de lancement</b></a></nav>
+<p class="pied">Document de travail. Chiffres relevés le 14 décembre 2026 dans les registres publics de Meta, Google et LinkedIn. Les estimations sont signalées comme telles. Les textes des publicités sont résumés, jamais recopiés.</p>
+</article>
+</main>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
